@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="Xin chào, mình là Thân – Frontend Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2d2f3f"/>
+      <stop offset="1" stop-color="#1e1f29"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#bd93f9"/>
+      <stop offset="0.55" stop-color="#ff79c6"/>
+      <stop offset="1" stop-color="#8be9fd"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#bd93f9"/>
+      <stop offset="0.5" stop-color="#ff79c6"/>
+      <stop offset="1" stop-color="#8be9fd"/>
+    </linearGradient>
+    <radialGradient id="glowPurple" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#bd93f9" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#bd93f9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8be9fd" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#8be9fd" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#6272a4" stroke-opacity="0.13" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card">
+      <rect width="960" height="300" rx="20"/>
+    </clipPath>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 14px; }
+    .hello { font-size: 22px; font-weight: 500; fill: #f8f8f2; }
+    .title { font-size: 92px; font-weight: 800; fill: url(#name); letter-spacing: -2px; }
+    .role { font-size: 23px; font-weight: 600; fill: #f8f8f2; }
+    .tags { font-size: 15px; font-weight: 500; fill: #9aa5ce; letter-spacing: 0.4px; }
+    .kw { fill: #ff79c6; } .id { fill: #f8f8f2; } .key { fill: #8be9fd; } .str { fill: #f1fa8c; }
+    .pun { fill: #f8f8f2; } .num { fill: #6272a4; } .cmt { fill: #6272a4; font-style: italic; }
+    .line { animation: reveal 0.45s ease-out both; }
+    .l1 { animation-delay: 0.3s; } .l2 { animation-delay: 0.7s; } .l3 { animation-delay: 1.1s; }
+    .l4 { animation-delay: 1.5s; } .l5 { animation-delay: 1.9s; } .l6 { animation-delay: 2.3s; }
+    .cursor { opacity: 0; animation: blink 1.1s steps(1) 2.7s infinite; }
+    .fade { animation: rise 0.7s ease-out both; }
+    .f1 { animation-delay: 0.1s; } .f2 { animation-delay: 0.3s; } .f3 { animation-delay: 0.6s; } .f4 { animation-delay: 0.8s; }
+    .barAnim { transform-origin: 48px 0; animation: grow 0.9s cubic-bezier(.2,.8,.2,1) 0.5s both; }
+    .driftA { animation: driftA 14s ease-in-out infinite alternate; }
+    .driftB { animation: driftB 18s ease-in-out infinite alternate; }
+    .flow { stroke-dasharray: 6 10; animation: flow 1.6s linear infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .p2 { animation-delay: 0.6s; } .p3 { animation-delay: 1.2s; } .p4 { animation-delay: 1.8s; }
+    @keyframes reveal { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes driftA { from { transform: translate(0, 0); } to { transform: translate(50px, 24px); } }
+    @keyframes driftB { from { transform: translate(0, 0); } to { transform: translate(-44px, -18px); } }
+    @keyframes flow { to { stroke-dashoffset: -32; } }
+    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 0.9; } 50% { transform: scale(1.45); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .fade, .barAnim { animation: none; }
+      .cursor { animation: none; opacity: 1; }
+      .driftA, .driftB, .flow, .pulse { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="960" height="300" fill="url(#bg)"/>
+    <rect width="960" height="300" fill="url(#grid)"/>
+    <circle class="driftA" cx="130" cy="40" r="230" fill="url(#glowPurple)"/>
+    <circle class="driftB" cx="860" cy="290" r="250" fill="url(#glowCyan)"/>
+
+    <g fill="none" stroke-width="1.5" stroke-linecap="round">
+      <path class="flow" d="M48 262 H150 L182 238 H292 L324 262 H420" stroke="#bd93f9" stroke-opacity="0.55"/>
+    </g>
+    <g>
+      <circle class="pulse" cx="48" cy="262" r="4" fill="#bd93f9"/>
+      <circle class="pulse p2" cx="182" cy="238" r="4" fill="#ff79c6"/>
+      <circle class="pulse p3" cx="292" cy="238" r="4" fill="#8be9fd"/>
+      <circle class="pulse p4" cx="420" cy="262" r="4" fill="#50fa7b"/>
+    </g>
+
+    <g class="sans">
+      <text class="hello fade f1" x="48" y="66">👋 Xin chào, mình là</text>
+      <text class="title fade f2" x="44" y="156">Thân</text>
+      <rect class="barAnim" x="48" y="174" width="150" height="5" rx="2.5" fill="url(#bar)"/>
+      <text class="role fade f3" x="48" y="212">Frontend Developer</text>
+      <text class="tags fade f4" x="278" y="211">React · Next.js · NestJS</text>
+    </g>
+
+    <g filter="url(#shadow)">
+      <rect x="500" y="40" width="420" height="220" rx="14" fill="#282a36" stroke="#44475a" stroke-width="1.2"/>
+      <path d="M500 54 a14 14 0 0 1 14 -14 h392 a14 14 0 0 1 14 14 v22 h-420 z" fill="#21222c"/>
+      <path d="M500 76 H920" stroke="#44475a" stroke-width="1"/>
+      <circle cx="524" cy="58" r="6" fill="#ff5555"/>
+      <circle cx="544" cy="58" r="6" fill="#f1fa8c"/>
+      <circle cx="564" cy="58" r="6" fill="#50fa7b"/>
+      <text class="mono" x="710" y="63" text-anchor="middle" fill="#6272a4" font-size="13">than.ts</text>
+    </g>
+
+    <g class="mono">
+      <text class="line l1" y="108"><tspan class="num" x="520">1</tspan><tspan class="kw" x="548">const</tspan><tspan class="id"> than </tspan><tspan class="kw">=</tspan><tspan class="pun"> {</tspan></text>
+      <text class="line l2" y="134"><tspan class="num" x="520">2</tspan><tspan class="key" x="566">role</tspan><tspan class="pun">: </tspan><tspan class="str">"Frontend Developer"</tspan><tspan class="pun">,</tspan></text>
+      <text class="line l3" y="160"><tspan class="num" x="520">3</tspan><tspan class="key" x="566">stack</tspan><tspan class="pun">: [</tspan><tspan class="str">"React"</tspan><tspan class="pun">, </tspan><tspan class="str">"Next.js"</tspan><tspan class="pun">, </tspan><tspan class="str">"NestJS"</tspan><tspan class="pun">],</tspan></text>
+      <text class="line l4" y="186"><tspan class="num" x="520">4</tspan><tspan class="key" x="566">from</tspan><tspan class="pun">: </tspan><tspan class="str">"North side, Việt Nam"</tspan><tspan class="pun">,</tspan></text>
+      <text class="line l5" y="212"><tspan class="num" x="520">5</tspan><tspan class="key" x="566">motto</tspan><tspan class="pun">: </tspan><tspan class="str">"Code vì tiền"</tspan><tspan class="pun">,</tspan></text>
+      <text class="line l6" y="238"><tspan class="num" x="520">6</tspan><tspan class="pun" x="548">};</tspan></text>
+      <rect class="cursor" x="567" y="225" width="8" height="16" fill="#f8f8f2"/>
+    </g>
+  </g>
+</svg>
